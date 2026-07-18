@@ -113,7 +113,7 @@ logic-box/
 
 *Jiya*
 
-- GitHub: https://github.com/jiyakosambiya75-design
+- linkdin: 
 - Email: jiyakosambiya75@gmail.com
 
 
@@ -141,3 +141,4 @@ We love open-source collaboration! 💖 If you are interested in refining code c
 4. 🚀 Push the functional update directly upstream (`git push origin feature/AddedNewLogicalRule...
 
 ---
+
