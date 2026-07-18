@@ -3,7 +3,8 @@
 A super-lightweight, zero-dependency Python rule engine designed to evaluate dynamic conditional logic and complex business rules using clean, human-readable Python dictionaries or JSON structures. ✨
 
 🌟 Overview
-Eliminate messy, hardcoded, and deep nested if-else blocks inside your application layer. 🛑 With Logic Box, you can completely externalize your application rules, save them dynamically in databases (SQL or NoSQL), and modify business workflows on the fly without deploying new code or restarting your production servers. 🚀
+Eliminate messy, hardcoded, and deep nested if-else blocks inside your application layer.
+🛑 With Logic Box, you can completely externalize your application rules, save them dynamically in databases (SQL or NoSQL), and modify business workflows on the fly without deploying new code or restarting your production servers. 🚀
 
 It is built specifically for configuration-driven applications, access control lists (ACLs), dynamic pricing engines, and multi-step validation systems.
 
@@ -113,7 +114,7 @@ logic-box/
 
 *Jiya*
 
-- linkdin: 
+- linkdin: www.linkedin.com/in/jiya-kosambiya-86306141b 
 - Email: jiyakosambiya75@gmail.com
 
 
@@ -127,7 +128,7 @@ Our developer community works actively to deliver modern features. Here is what 
 - [ ] ⚡ **Performance Caching Integration**: Optional native caching integration loops to accelerate identical lookup evaluations across active workflows.
 
 ---
-Explaintion video :
+Explaintion video :https://drive.google.com/file/d/1pgOx95pfZRTA-vtDBU1ZPeyJmltHWav-/view?usp=sharing
 
 
 
