@@ -10,12 +10,19 @@ It is built specifically for configuration-driven applications, access control l
 
 ✨ Key Features
 🎯 Minimal API Entrypoint: Only one primary evaluation function (evaluate) to learn, maintain, and integrate.
+
 🌳 Deep Hierarchical Nesting: Unlimited chaining of multi-level AND and OR logic gates to form highly structured decision matrices.
+
 🔌 Native JSON Compatibility: Rules are constructed as basic Python dictionaries, making them fully compatible with JSON serialization, MongoDB documents, PostgreSQL JSONB formats, or system YAML files.
+
 🛡️ Robust Type & Error Resilience: Fails safely when fields are absent or data types clash during critical evaluation tasks.
+
 ⚡ Absolute Pure Python Architecture: Built with zero external dependencies, minimizing your supply-chain vulnerabilities while ensuring rapid execution speeds.
+
 🧵 Thread-Safe Evaluations: Read-only structure design guarantees thread safety across concurrent web worker threads (Gunicorn, Uvicorn).
+
 📥 Installation
+
 You can install the stable package build directly from PyPI using pip:
 
 pip install logic-box
